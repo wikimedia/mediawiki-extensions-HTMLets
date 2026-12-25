@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"htmlets-desc": "<code>&lt;htmlet&gt;</code> ٹیگ ورت کے فائلاں توں HTML ٹکڑے اندر پاوݨ ݙیندے",
+	"htmlets-filenotfound": "HTML فائل کائنی لبھ سڳی: $1",
+	"htmlets-loadfailed": "HTML فائل لوڈ کرݨ وچ ناکام تھی ڳیا: $1"
+}
